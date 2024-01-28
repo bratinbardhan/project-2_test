@@ -1,3 +1,6 @@
 
 def helper_529(nums):
     return [x for x in nums if x % 5 == 0]
+
+def helper_922(nums):
+    return [x for x in nums if x % 3 == 0]
