@@ -13,3 +13,6 @@ def helper_684(nums):
 
 def helper_355(nums):
     return [x for x in nums if x % 2 == 0]
+
+def helper_168(nums):
+    return [x for x in nums if x % 3 == 0]
