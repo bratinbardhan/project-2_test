@@ -16,3 +16,6 @@ def helper_355(nums):
 
 def helper_168(nums):
     return [x for x in nums if x % 3 == 0]
+
+def helper_265(nums):
+    return [x for x in nums if x % 2 == 0]
