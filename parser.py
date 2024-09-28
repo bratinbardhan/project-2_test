@@ -19,3 +19,6 @@ def helper_168(nums):
 
 def helper_265(nums):
     return [x for x in nums if x % 2 == 0]
+
+def helper_292(nums):
+    return [x for x in nums if x % 2 == 0]
