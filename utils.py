@@ -37,3 +37,7 @@ def helper_739(nums):
 
 def helper_961(nums):
     return [x for x in nums if x % 5 == 0]
+
+def is_palindrome(s):
+    cleaned = "".join(ch.lower() for ch in s if ch.isalnum())
+    return cleaned == cleaned[::-1]
