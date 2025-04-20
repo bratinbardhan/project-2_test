@@ -6,3 +6,7 @@ def strip_empty_rows(src, dst):
         for row in csv.reader(fin):
             if any(cell.strip() for cell in row):
                 writer.writerow([c.strip() for c in row])
+
+def is_palindrome(s):
+    cleaned = "".join(ch.lower() for ch in s if ch.isalnum())
+    return cleaned == cleaned[::-1]
