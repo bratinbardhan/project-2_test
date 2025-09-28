@@ -10,3 +10,10 @@ def strip_empty_rows(src, dst):
 def is_palindrome(s):
     cleaned = "".join(ch.lower() for ch in s if ch.isalnum())
     return cleaned == cleaned[::-1]
+
+def max_subarray(nums):
+    best = cur = nums[0]
+    for x in nums[1:]:
+        cur = max(x, cur + x)
+        best = max(best, cur)
+    return best
